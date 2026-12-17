@@ -38,7 +38,7 @@ Lab accepts baseline and target execution results and checks explicit invariants
 
 ## Evidence registry
 
-The experimental Solidity registry commits report hashes, publisher identity and source block coordinates. Publication requires owner authorization. Commitments establish integrity of the supplied hash and metadata, not correctness of the analysis. Compilation, independent audit and deployment are separate milestones.
+The experimental Solidity registry commits report hashes, publisher identity and source block coordinates. Publication requires owner authorization. Commitments establish integrity of the supplied hash and metadata, not correctness of the analysis. Initial compilation and tests passed in GitHub Actions. Independent audit and deployment are separate milestones.
 
 ## Provider integration requirements
 

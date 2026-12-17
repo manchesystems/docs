@@ -6,7 +6,7 @@
 - Local fixture-based invariant checks.
 - Read-only SDK, CLI and experimental MCP stdio entrypoint.
 - In-memory chain history and known-parent reorganization handling.
-- Solidity registry source and test harness; compilation not yet confirmed.
+- Solidity registry source and test harness; initial compilation and tests passed in GitHub Actions.
 - Website preview and public technical documentation.
 
 ## Next engineering milestones

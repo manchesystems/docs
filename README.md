@@ -20,7 +20,7 @@ Technical reference for the proposed Manche Dependency Protocol. Understand What
 | [graph](https://github.com/manchesystems/graph) | Directed graph, reverse queries and cycle detection | Local baseline |
 | [signal](https://github.com/manchesystems/signal) | Block-pinned bytecode and implementation comparison | Local baseline |
 | [lab](https://github.com/manchesystems/lab) | Compatibility invariants over supplied execution results | Local baseline |
-| [contracts](https://github.com/manchesystems/contracts) | Authorized Solidity evidence commitments | Uncompiled / not deployed |
+| [contracts](https://github.com/manchesystems/contracts) | Authorized Solidity evidence commitments | CI passed / not deployed |
 | [sdk](https://github.com/manchesystems/sdk) | Read-only RPC client and snapshot envelope | Experimental |
 | [cli](https://github.com/manchesystems/cli) | Local JSON snapshot commands and report export | Local baseline |
 | [mcp](https://github.com/manchesystems/mcp) | Read-only stdio tools, protocol subset 2025-03-26 | Experimental |
